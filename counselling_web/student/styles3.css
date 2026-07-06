@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    /*background-color: #f0f0f0;*/
+    background: url(back1.png)no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container h1 {
+    margin-bottom: 20px;
+}
+
+.container label, .container input {
+    display: block;
+    margin: 10px 0;
+    font-size: 1em;
+}
+
+.container button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+

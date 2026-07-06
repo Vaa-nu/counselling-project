@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles3.css">
+    <title>User Set Date and Time</title>
+</head>
+
+<header id="header">
+    <div class="head-container">
+        <div class="quote">
+           
+                <span><a href="option.html" target="_blank"><img src="img/goback.png" height="50px"></a></span>
+            
+           <h1>------------------------------</h1>
+           <h1>Appointment Time !</h1>
+           <h1>------------------------------</h1>
+            </div>
+        </div>
+
+<body>
+    <div class="container">
+        <h1>Set Date and Time</h1>
+        <form action="save_datetime.php" method="post">
+            <label for="datetime">Select Date and Time:</label>
+            <input type="datetime-local" id="datetime" name="datetime" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
+
